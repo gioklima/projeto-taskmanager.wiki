@@ -1,47 +1,48 @@
-# 📝 Gerenciador de Tarefas CLI
+<div align="center">
 
-Bem-vindo à Wiki do projeto **Gerenciador de Tarefas CLI**, desenvolvido por **Giovanna Lima** como parte da disciplina **Processos de Desenvolvimento de Software e Lógica de Programação**.
+# 💻 **Gerenciador de Tarefas — CLI em Python**
+### _Projeto desenvolvido com metodologia ágil Kanban_
 
----
-
-## 🎯 Objetivo do Projeto
-Criar um **gerenciador de tarefas via linha de comando (CLI)**, onde o usuário possa:
-- Adicionar novas tarefas  
-- Listar todas as tarefas  
-- Marcar tarefas como concluídas  
-- Excluir tarefas  
-- Salvar os dados em arquivo 
-
-O projeto aplica **conceitos de lógica de programação**, **estrutura de dados** e **metodologia ágil Kanban**.
+🧠 **Disciplina:** Processos de Desenvolvimento de Software e Lógica e Linguagem de Programação  
+🏫 **Instituição:** E.E Infante Dom Henrique — 2025  
+👩‍💻 **Autora:** Giovanna Lima  
 
 ---
 
-## ⚙️ Metodologia Utilizada
-A metodologia **Kanban** foi adotada para organizar o fluxo de trabalho, com as etapas:
+</div>
 
-| A Fazer | Em Andamento | Concluído |
-|----------|---------------|-----------|
-| Criar menu principal | Adicionar função de listagem | Testar e revisar código |
+## 🌟 Visão Geral
 
-**Definition of Done (DoD):**
-- Código funcional e sem erros  
-- Testes realizados manualmente  
-- Documentação atualizada  
+O **Gerenciador de Tarefas (CLI)** é um programa desenvolvido em **Python**, com o objetivo de ajudar o usuário a **organizar suas tarefas** diretamente pelo **terminal**.  
+O sistema permite **adicionar, listar, concluir e remover tarefas**, salvando automaticamente as informações em um arquivo de texto.
+
+Este projeto foi desenvolvido aplicando **metodologia ágil Kanban**, demonstrando o processo de desenvolvimento organizado, iterativo e colaborativo.
 
 ---
 
-## 💻 Tecnologias e Ferramentas
-- **Linguagem:** Python 3  
-- **Editor:** Visual Studio Code  
-- **Controle de Versão:** Git e GitHub  
-- **Metodologia:** Kanban  
+## ⚙️ Tecnologias Utilizadas
+
+| Categoria | Ferramenta / Tecnologia |
+|------------|------------------------|
+| Linguagem | Python 3 |
+| Metodologia | Kanban |
+| Ambiente | VS Code |
+| Documentação | GitHub Wiki |
+| SO Utilizado | Windows 11 |
 
 ---
 
-## 🚀 Como Executar
-1. Tenha o **Python 3** instalado.  
-2. Baixe o projeto ou clone o repositório.  
-3. Execute o comando:
-   ```bash
-   python main.py
+## 🧩 Funcionalidades do Sistema
+
+| ID | Funcionalidade | Descrição |
+|----|----------------|------------|
+| 1 | **Adicionar Tarefa** | O usuário digita uma nova tarefa e ela é adicionada à lista. |
+| 2 | **Listar Tarefas** | Mostra todas as tarefas salvas, numeradas. |
+| 3 | **Concluir Tarefa** | Marca uma tarefa como “(Concluída)”. |
+| 4 | **Remover Tarefa** | Exclui tarefas indesejadas. |
+| 5 | **Salvar/Carregar** | Armazena e recupera as tarefas do arquivo `tarefas.txt`. |
+
+---
+## 🗂️ Kanban do Projeto
+
 
