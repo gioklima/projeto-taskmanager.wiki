@@ -1,5 +1,3 @@
-# 📘 Visão Geral do Projeto
-
 ## 🎯 Objetivo
 O projeto **Gerenciador de Tarefas CLI** tem como objetivo ajudar o usuário a **organizar tarefas** diretamente no console, permitindo:
 - Adicionar novas tarefas  
