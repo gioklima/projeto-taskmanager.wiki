@@ -1,7 +1,7 @@
 <div align="center">
 
 # 💻 **Gerenciador de Tarefas — CLI em Python**
-### _Projeto desenvolvido com metodologia ágil Kanban_
+ _Projeto desenvolvido com metodologia ágil Kanban_
 
 🧠 **Disciplina:** Processos de Desenvolvimento de Software e Lógica e Linguagem de Programação  
 🏫 **Instituição:** E.E Infante Dom Henrique — 2025  
