@@ -10,7 +10,7 @@ Criar um **gerenciador de tarefas via linha de comando (CLI)**, onde o usuário 
 - Listar todas as tarefas  
 - Marcar tarefas como concluídas  
 - Excluir tarefas  
-- Salvar os dados em arquivo `.txt`
+- Salvar os dados em arquivo 
 
 O projeto aplica **conceitos de lógica de programação**, **estrutura de dados** e **metodologia ágil Kanban**.
 
