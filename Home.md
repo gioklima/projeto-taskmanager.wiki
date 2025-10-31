@@ -102,22 +102,10 @@ Copiar código
 3. Marcar Concluída
 4. Excluir Tarefa
 5. Sair
-
-Escolha uma opção: 1
-Digite o nome da tarefa: Estudar Python
-✅ Tarefa adicionada com sucesso!
-🧱 Código e Estrutura do Projeto
-📁 Estrutura de Pastas
-css
-Copiar código
-TaskManager/
-├── main.py
-├── tarefas.txt
-└── README.md
 ---
 
 ## 🔄 Retrospectiva
-### ✅ O que deu certo
+ ✅ O que deu certo
 Organização pessoal usando Kanban
 
 Entregas dentro do prazo
@@ -126,15 +114,14 @@ Código funcional e sem erros
 
 Clareza nas histórias de usuário
 
-### ⚠️ O que pode melhorar
+ ⚠️ O que pode melhorar
 Adicionar interface gráfica no futuro
 
 Criar testes automatizados
 
 Expandir o sistema para múltiplos usuários
 
-### 🚀 Próximos Passos
-Converter para aplicação web simples (Flask ou Streamlit)
+ 🚀 Próximos Passos
 
 Incluir categorias e prazos nas tarefas
 
