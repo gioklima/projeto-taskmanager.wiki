@@ -40,7 +40,7 @@ Este projeto foi desenvolvido aplicando **metodologia ágil Kanban**, demonstran
 | 2 | **Listar Tarefas** | Mostra todas as tarefas salvas, numeradas. |
 | 3 | **Concluir Tarefa** | Marca uma tarefa como “(Concluída)”. |
 | 4 | **Remover Tarefa** | Exclui tarefas indesejadas. |
-| 5 | **Salvar/Carregar** | Armazena e recupera as tarefas do arquivo `tarefas.txt`. |
+| 5 | **Salvar/Carregar** | Armazena e recupera as tarefas do arquivo `tarefas.json`. |
 
 ---
 ## 🗂️ Kanban do Projeto
